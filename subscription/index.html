@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="ko" data-page="subscription">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>구독 연간 vs 월 결제 계산기 - 생활 금융 계산기</title>
+<meta name="description" content="1년 구독을 한 번에·할부로 내는 게 나은지, 매월 내는 게 나은지. OTT, 음악, AI, 클라우드 같은 구독을 1년치로 결제하는 것과 매월 결제하는 것 중 어느 쪽이 싼지 비교해요. 연간 결제는 중간에 해지해도 환불이 없다고 보고 계산합니다.">
+<meta property="og:title" content="구독 연간 vs 월 결제 계산기 - 생활 금융 계산기">
+<meta property="og:description" content="1년 구독을 한 번에·할부로 내는 게 나은지, 매월 내는 게 나은지. OTT, 음악, AI, 클라우드 같은 구독을 1년치로 결제하는 것과 매월 결제하는 것 중 어느 쪽이 싼지 비교해요. 연간 결제는 중간에 해지해도 환불이 없다고 보고 계산합니다.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ko_KR">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;600;700;800&family=Noto+Sans+KR:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/style.css">
+</head><body>
+<header><div class="band"><div class="wrap">
+  <div class="brand"><h1><a href="/">생활 금융 계산기</a></h1><p>돈 쓰기 전에 한 번 계산해 보세요</p></div>
+  <nav id="nav" aria-label="계산기 목록"><a href="/">전체</a><a href="/installment/">할부 vs 일시불</a><a href="/subscription/">구독 연간 vs 월 결제</a><a href="/repay/">대출 상환방식 비교</a><a href="/refinance/">대출 갈아타기</a><a href="/prepay/">중도상환수수료</a><a href="/revolving/">리볼빙 이자</a><a href="/overdraft/">마이너스통장 vs 신용대출</a><a href="/cardfee/">카드 연회비 본전</a><a href="/overseas/">해외결제 수수료</a><a href="/savings/">예금·적금·파킹통장</a><a href="/goal/">목표 금액 모으기</a><a href="/car/">자동차 할부·현금·리스</a><a href="/buyhome/">집 살 때 드는 총비용</a><a href="/quit/">퇴사하면 받는 돈</a></nav>
+</div></div></header>
+<main>
+  <section id="home" class="band" hidden><div class="wrap" id="homeIn"></div></section>
+  <section id="tool" class="band"><div class="wrap tool">
+    <form class="panel" id="form" onsubmit="return false"><h2>구독 연간 vs 월 결제</h2><p class="lead">OTT, 음악, AI, 클라우드 같은 구독을 1년치로 결제하는 것과 매월 결제하는 것 중 어느 쪽이 싼지 비교해요. 연간 결제는 중간에 해지해도 환불이 없다고 보고 계산합니다.</p></form>
+    <div class="panel" aria-live="polite">
+      <p class="verdict" id="rv"></p>
+      <div class="big" id="rb"></div>
+      <p class="sub" id="rs"></p>
+      <p class="info" id="ri" hidden></p>
+      <div class="bars" id="rbars"></div>
+      <div id="rfig" hidden><div class="fig"><svg id="rsvg" role="img" aria-label="추이 차트"></svg></div><div class="legend" id="rleg"></div></div>
+      <details id="rtd" hidden><summary id="rts"></summary><div class="scroll"><table id="rt"></table></div></details>
+      <details class="how" id="rcd" hidden><summary>계산이 맞는지 직접 확인하기</summary><div id="rchk"></div></details>
+    </div>
+  </div></section>
+</main>
+<section class="band explain"><div class="wrap"><div id="howto"><h2>구독, 연간 결제가 정말 이득일까</h2><p>연간 결제는 월 환산 가격이 낮아 보이지만 1년치를 먼저 내야 하고, 중간에 해지해도 환불이 없는 경우가 많아요. 그래서 1년을 다 쓸 때만 이득인 경우가 흔합니다. 반대로 꾸준히 쓰는 서비스라면 연간 결제가 확실히 싸요.</p><div class="f">손익분기 개월 = 연간 결제 총액 ÷ 월 구독료<br>월간 결제 비용 = 월 구독료 × 실제 이용 개월 수</div><ul><li>연간 결제가 월 환산으로 20% 싸도, 9개월만 쓰고 끊으면 월간 결제가 더 쌀 수 있어요.</li><li>카드 할부로 나눠 내면 부담은 줄지만, 해지해도 남은 할부금이 청구될 수 있어요. 무이자인지 꼭 확인하세요.</li><li>쓰다 말다 하는 서비스는 월간 결제로 필요한 달만 쓰는 편이 대개 싸요.</li></ul><p>가격과 환불 정책은 서비스마다 다르니 결제 전에 약관을 확인하세요.</p></div><nav class="more" id="more" aria-label="다른 계산기"><span>다른 계산기</span><a href="/installment/">할부 vs 일시불</a><a href="/repay/">대출 상환방식 비교</a><a href="/refinance/">대출 갈아타기</a><a href="/prepay/">중도상환수수료</a><a href="/revolving/">리볼빙 이자</a><a href="/overdraft/">마이너스통장 vs 신용대출</a><a href="/cardfee/">카드 연회비 본전</a><a href="/overseas/">해외결제 수수료</a><a href="/savings/">예금·적금·파킹통장</a><a href="/goal/">목표 금액 모으기</a><a href="/car/">자동차 할부·현금·리스</a><a href="/buyhome/">집 살 때 드는 총비용</a><a href="/quit/">퇴사하면 받는 돈</a></nav></div></section>
+<footer class="band"><div class="wrap">이 계산기는 참고용입니다. 실제 수수료, 금리, 세율, 지급액은 카드사·금융사·기관마다 다르고 제도도 바뀌니 계약이나 신청 전에 해당 기관에 꼭 확인하세요. 입력값은 이 브라우저에만 저장됩니다.</div></footer>
+<script src="/assets/app.js"></script>
+</body>
+</html>
