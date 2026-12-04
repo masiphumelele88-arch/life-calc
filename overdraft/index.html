@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="ko" data-page="overdraft">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>마이너스통장 vs 신용대출 계산기 - 생활 금융 계산기</title>
+<meta name="description" content="쓴 만큼 내는지, 전액에 내는지 어디가 싼지. 마이너스통장은 쓴 금액에만, 신용대출은 받은 전액에 이자가 붙어요. 얼마나 쓰느냐에 따라 유리한 쪽이 바뀝니다.">
+<meta property="og:title" content="마이너스통장 vs 신용대출 계산기 - 생활 금융 계산기">
+<meta property="og:description" content="쓴 만큼 내는지, 전액에 내는지 어디가 싼지. 마이너스통장은 쓴 금액에만, 신용대출은 받은 전액에 이자가 붙어요. 얼마나 쓰느냐에 따라 유리한 쪽이 바뀝니다.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ko_KR">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;600;700;800&family=Noto+Sans+KR:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/style.css">
+</head><body>
+<header><div class="band"><div class="wrap">
+  <div class="brand"><h1><a href="/">생활 금융 계산기</a></h1><p>돈 쓰기 전에 한 번 계산해 보세요</p></div>
+  <nav id="nav" aria-label="계산기 목록"><a href="/">전체</a><a href="/installment/">할부 vs 일시불</a><a href="/repay/">대출 상환방식 비교</a><a href="/refinance/">대출 갈아타기</a><a href="/prepay/">중도상환수수료</a><a href="/revolving/">리볼빙 이자</a><a href="/overdraft/">마이너스통장 vs 신용대출</a><a href="/cardfee/">카드 연회비 본전</a><a href="/overseas/">해외결제 수수료</a><a href="/savings/">예금·적금·파킹통장</a><a href="/goal/">목표 금액 모으기</a><a href="/car/">자동차 할부·현금·리스</a><a href="/buyhome/">집 살 때 드는 총비용</a><a href="/quit/">퇴사하면 받는 돈</a></nav>
+</div></div></header>
+<main>
+  <section id="home" class="band" hidden><div class="wrap" id="homeIn"></div></section>
+  <section id="tool" class="band"><div class="wrap tool">
+    <form class="panel" id="form" onsubmit="return false"><h2>마이너스통장 vs 신용대출</h2><p class="lead">마이너스통장은 쓴 금액에만, 신용대출은 받은 전액에 이자가 붙어요. 얼마나 쓰느냐에 따라 유리한 쪽이 바뀝니다.</p></form>
+    <div class="panel" aria-live="polite">
+      <p class="verdict" id="rv"></p>
+      <div class="big" id="rb"></div>
+      <p class="sub" id="rs"></p>
+      <p class="info" id="ri" hidden></p>
+      <div class="bars" id="rbars"></div>
+      <div id="rfig" hidden><div class="fig"><svg id="rsvg" role="img" aria-label="추이 차트"></svg></div><div class="legend" id="rleg"></div></div>
+      <details id="rtd" hidden><summary id="rts"></summary><div class="scroll"><table id="rt"></table></div></details>
+      <details class="how" id="rcd" hidden><summary>계산이 맞는지 직접 확인하기</summary><div id="rchk"></div></details>
+    </div>
+  </div></section>
+</main>
+<section class="band explain"><div class="wrap"><div id="howto"><h2>마이너스통장과 신용대출, 무엇이 다른가요?</h2><p>마이너스통장은 한도 안에서 쓴 금액에만 이자가 붙고, 신용대출은 받은 금액 전체에 대출 기간 내내 이자가 붙습니다. 금리는 신용대출이 낮은 경우가 많지만 전액에 이자를 내므로, 실제로 쓰는 비율이 낮으면 마이너스통장이 더 쌀 수 있어요.</p><div class="f">마이너스통장 이자 = 한도 × 사용 비율 × 금리 × 기간<br>신용대출 비용 = 대출금 × 금리 × 기간 + 중도상환수수료</div><p>카드론은 한 번에 받을 수 있지만 금리가 높은 편이라 다른 방법이 어려울 때 마지막 수단으로 비교해 보세요.</p></div><nav class="more" id="more" aria-label="다른 계산기"><span>다른 계산기</span><a href="/installment/">할부 vs 일시불</a><a href="/repay/">대출 상환방식 비교</a><a href="/refinance/">대출 갈아타기</a><a href="/prepay/">중도상환수수료</a><a href="/revolving/">리볼빙 이자</a><a href="/cardfee/">카드 연회비 본전</a><a href="/overseas/">해외결제 수수료</a><a href="/savings/">예금·적금·파킹통장</a><a href="/goal/">목표 금액 모으기</a><a href="/car/">자동차 할부·현금·리스</a><a href="/buyhome/">집 살 때 드는 총비용</a><a href="/quit/">퇴사하면 받는 돈</a></nav></div></section>
+<footer class="band"><div class="wrap">이 계산기는 참고용입니다. 실제 수수료, 금리, 세율, 지급액은 카드사·금융사·기관마다 다르고 제도도 바뀌니 계약이나 신청 전에 해당 기관에 꼭 확인하세요. 입력값은 이 브라우저에만 저장됩니다.</div></footer>
+<script src="/assets/app.js"></script>
+</body>
+</html>
