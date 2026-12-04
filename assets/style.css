@@ -87,3 +87,4 @@ section[hidden],[hidden]{display:none!important}
 .more a{font-size:14px;color:var(--ink);border:1px solid var(--line);border-radius:999px;padding:8px 14px;text-decoration:none;min-height:40px;display:inline-flex;align-items:center}
 .more a:focus-visible{outline:3px solid var(--brick);outline-offset:2px}
 footer{font-size:13px;color:var(--mute)}
+.asof{font-size:13px;color:var(--mute);border-top:1px solid var(--line);padding-top:10px;margin-top:18px}
